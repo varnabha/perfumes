@@ -31,10 +31,10 @@ const CONFIG = {
     // Supabase Configuration - UPDATE THESE WITH YOUR CREDENTIALS
     supabase: {
         // Replace with your Supabase project URL
-        url: "https://your-project.supabase.co",
+        url: "https://ytzsknuenyehkhgwsysd.supabase.co",
         
         // Replace with your Supabase anon key
-        anonKey: "your-anon-key-here"
+        anonKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inl0enNrbnVlbnllaGtoZ3dzeXNkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMzMTcxMDQsImV4cCI6MjA4ODg5MzEwNH0.NxWg7I8x4tpis2GAT9EzHVm0x3eeStY7P93-c1rLvEg"
     },
 
     // Admin Configuration
